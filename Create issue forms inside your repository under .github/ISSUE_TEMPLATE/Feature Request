@@ -1,0 +1,16 @@
+name: Feature Request
+description: Suggest an idea or user story
+labels: ["type: feature"]
+body:
+  - type: textarea
+    id: user_story
+    attributes:
+      label: User Story
+      placeholder: "As a [role], I want to [action], so that [benefit]."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance Criteria
+      placeholder: "- [ ] Must support X\n- [ ] Must handle error Y"
